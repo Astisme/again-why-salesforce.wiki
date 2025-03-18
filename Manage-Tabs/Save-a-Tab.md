@@ -1,8 +1,6 @@
 # Introduction
 
-"To Add a Tab" or "To Favorite a Tab" means to Save a particular page in the extension.
-Saved pages are shown inside Salesforce Setup page, next to `Home` and `Object Manager`, directly below the `Search Setup` search bar.
-Saved pages are also shown inside the popup of the extension, accessible by clicking on its icon at the top of your browser.
+To "Add a Tab" or to "Favorite a Tab" means to Save a particular page in the extension.
 
 To read about what constitutes a Tab, please [read this article](What-is-a-Tab).
 

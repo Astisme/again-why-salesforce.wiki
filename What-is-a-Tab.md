@@ -2,6 +2,7 @@
 
 A Tab or a "Favourite Tab" is the core part of this extension. It enables you to move faster between various Salesforce Setup pages without having to manually search everytime.
 Tabs are shown inside Salesforce Setup page, next to `Home` and `Object Manager`, directly below the `Search Setup` search bar.
+Tabs are also shown inside the popup of the extension, accessible by clicking on its icon at the top of your browser.
 
 To read about how to Save a Tab, please [read this article](Save-a-Tab).
 
@@ -32,6 +33,7 @@ This contitues the link to where the Tab will send you to. This is a special kin
 ## Org
 
 This is an _optional_ property which allows you to segregate a Tab to only a particular `Org`. Valid values include everything from your Org link which is found between `https://www.` and `.my.salesforce-setup.com/` (or `.my.salesforce.com/` or `.lightning.force.com`).
+Tabs which have this property filled in are known as **org-specific** Tabs.
 
 ### Example
 - myproductionorg

@@ -1,17 +1,15 @@
 # Introduction
 
-"To Remove a Tab" or "To Unfavorite a Tab" means to Remove a particular page in the extension.
-Saved pages are shown inside Salesforce Setup page, next to `Home` and `Object Manager`, directly below the `Search Setup` search bar.
-Saved pages are also shown inside the popup of the extension, accessible by clicking on its icon at the top of your browser.
+To "Remove a Tab" or to "Unfavorite a Tab" means to Remove a particular page in the extension.
 
-To read about how to "Remove multiple Tabs", please read this article. TODO
+To read about how to "Remove Multiple Tabs", please [read this article](Remove-Multiple-Tabs).
 
 To read about how to "Save a Tab", please [read this article](Save-a-Tab).
 
-To read about what constitutes a Tab, please[read this article](What-is-a-Tab). 
+To read about what constitutes a Tab, please [read this article](What-is-a-Tab). 
 
 # Actions
-There are multiple ways to remove a Tab so we'll go over this starting from the Popup and moving on to what is available in the Salesforce page.
+There are multiple ways to "Remove a Tab", so we'll go over this starting from the Popup and moving on to what is available in the Salesforce page.
 
 ## Popup
 In the Popup page, you'll see all the already saved Tabs (if you haven't set up any of them yet, you'll still find 3 default Tabs ready for you to try) and at the end of each line, a red `Delete` button is shown.
