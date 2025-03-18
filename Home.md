@@ -6,12 +6,12 @@ Please select a topic which suits your interest and have fun reading!
 
 # Manage Tabs
 
-[Save a Tab](./Manage\ Tabs/Save-a-Tab.md)
+[Save a Tab](./Manage-Tabs/Save-a-Tab.md)
 
-[Remove a Tab](./Manage\ Tabs/Remove-a-Tab.md)
+[Remove a Tab](./Manage-Tabs/Remove-a-Tab.md)
 
-[Remove Multiple Tabs](./Manage\ Tabs/Remove-Multiple-Tabs.md)
+[Remove Multiple Tabs](./Manage-Tabs/Remove-Multiple-Tabs.md)
 
-[Import Tabs](./Manage\ Tabs/Import-Tabs.md)
+[Import Tabs](./Manage-Tabs/Import-Tabs.md)
 
-[Export Tabs](./Manage\ Tabs/Export-Tabs.md)
+[Export Tabs](./Manage-Tabs/Export-Tabs.md)
