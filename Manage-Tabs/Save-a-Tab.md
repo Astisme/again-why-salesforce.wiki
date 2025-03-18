@@ -4,7 +4,7 @@
 Saved pages are shown inside Salesforce Setup page, next to `Home` and `Object Manager`, directly below the `Search Setup` search bar.
 Saved pages are also shown inside the popup of the extension, accessible by clicking on its icon at the top of your browser.
 
-To read about what constitutes a Tab, please [read this article](../What-is-a-Tab).
+To read about what constitutes a Tab, please [read this article](What-is-a-Tab).
 
 # Actions
 There are multiple ways to add a Tab so we'll go over this starting from the Popup and moving on to what is available in the Salesforce page.

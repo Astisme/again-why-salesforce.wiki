@@ -3,7 +3,7 @@
 A Tab or a "Favourite Tab" is the core part of this extension. It enables you to move faster between various Salesforce Setup pages without having to manually search everytime.
 Tabs are shown inside Salesforce Setup page, next to `Home` and `Object Manager`, directly below the `Search Setup` search bar.
 
-To read about how to Save a Tab, please [read this article](./Manage Tabs/Save-a-Tab).
+To read about how to Save a Tab, please [read this article](Save-a-Tab).
 
 # Definition
 

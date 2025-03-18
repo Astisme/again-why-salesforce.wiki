@@ -6,9 +6,9 @@ Saved pages are also shown inside the popup of the extension, accessible by clic
 
 To read about how to "Remove multiple Tabs", please read this article. TODO
 
-To read about how to "Save a Tab", please [read this article](./Save-a-Tab).
+To read about how to "Save a Tab", please [read this article](Save-a-Tab).
 
-To read about what constitutes a Tab, please[read this article](../What-is-a-Tab). 
+To read about what constitutes a Tab, please[read this article](What-is-a-Tab). 
 
 # Actions
 There are multiple ways to remove a Tab so we'll go over this starting from the Popup and moving on to what is available in the Salesforce page.
