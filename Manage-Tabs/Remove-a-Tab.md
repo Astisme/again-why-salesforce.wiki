@@ -27,8 +27,11 @@ Be sure to have navigated to the page you want to remove before clicking on the 
 To do so, first click the Tab you want to remove (to navigate to its page); then, click on the Slashed Star.
 
 ### Context Menu
-There are 2 more ways to remove a Tab: using Context Menus.
+There are 2 more ways to remove a Tab using Context Menus.
 #### Method 1
 When you're on a page you'd like to remove, right-click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Remove tab` in the sub-menu. You should see a message on the screen telling you that the Tabs have been saved correctly.
 #### Method 2
 From any Salesforce Setup page, right-click on the Tab you want to remove (near the top of the page) then move your mouse to `Again, Why Salesforce` then move it to `Remove tab(s)` in the sub-menu and click `This tab` in its sub-menu. You should see a message on the screen telling you that the Tabs have been saved correctly.
+
+### Keyboard Shortcut
+When you're on a page you'd like to remove, perform the keyboard shortcut linked to the `Remove Tab` function (default: `Alt+Shift+R`; MacOS default: `Option+Shift+R`). You should see a message on the screen telling you that the Tabs have been saved correctly.

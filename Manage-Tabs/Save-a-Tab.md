@@ -32,5 +32,7 @@ You may save any Salesforce Setup page, even ones which correlate to a Custom Fi
 These Tabs are known as org-specific Tabs and are shown in bold in Salesforce and with a checkbox in the Popup.
 
 ### Context Menu
-There's another way to save a Tab: using Context Menus.
 When you're on a page you'd like to save, right-click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Save as tab` in the sub-menu.
+
+### Keyboard Shortcut
+When you're on a page you'd like to remove, perform the keyboared shortcut linked to the `Save Tab` function (default: `Alt+Shift+P`; MacOS default: `Option+Shift+P`). You should see a message on the screen telling you that the Tabs have been saved correctly.

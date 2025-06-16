@@ -56,4 +56,17 @@ A Tab is any of these values:
     url: "Queues/home",
     org: "myproductionorg"
 },
+{
+    label: "Wiki",
+    url: "https://www.wikipedia.org/wiki/Salesforce",
+},
+{
+    label: "Classic",
+    url: "/ltng/switcher?destination=classic&referrer=%2Flightning%2Fsetup%2FSetupOneHome%2Fhome",
+},
+{
+    label: "Case",
+    url: "ObjectManager/Case/FieldsAndRelationships/view",
+    org: "mysandboxorg--customname.sandbox"
+},
 ```
