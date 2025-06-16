@@ -17,3 +17,6 @@ Then you may pick where to open the other Org (in the same browser tab or in a n
 
 When you click the `Continue` button, a confirmation dialog will open. Please check that the link is correct and click on `Confirm`.
 The link will open where you specified.
+
+## Tip
+The URL input field has a trick up its sleeve: it follows the same logic as the Tab's `org` property! Try pasting a full URL instead of writing the ORG name!

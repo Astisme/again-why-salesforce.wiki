@@ -4,14 +4,15 @@ To "Import a Tab" means to massively add favourite Tabs listed on a `.json` file
 
 To read about what constitutes a Tab, please [read this article](What-is-a-Tab).
 
-To read about how to Save a Tab, please [read this article](Save-a-Tab).
+To read about how to "Save a Tab", please [read this article](Save-a-Tab).
 
 # Actions
 There are 3 ways to get to the Import Modal and all of them require you to be on a Salesforce Setup page.
 ![import-modal.png](https://github.com/Astisme/again-why-salesforce/blob/main/images/import-modal.png)
 
-Popup|Open the Popup and click on the `Import` button at the top right.
+Where|What
 -|-
+Popup|Open the Popup and click on the `Import` button at the top right.
 Context Menu|Right-click anywhere on the page (not on a link though); move your mouse to `Again, Why Salesforce` and click `Import Tabs`.
 -|-
 Keyboard Shortcut|Perform the keyboard shortcut linked to the `Import` function (default: `Alt+Shift+M`; MacOS default: `Option+Shift+M`)
@@ -46,5 +47,3 @@ Tabs before: a, @, b, c\* _(c is org-specific, @ is for another Org)_
 Tabs to import: d\*, e, #, g _(d is org-specific, # is for another Org)_
 _"Overwrite saved Tabs" is checked AND "Preserve Tabs for other Orgs" is unchecked_
 Tabs after: d\*, e, #, g
-
-

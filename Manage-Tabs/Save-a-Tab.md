@@ -4,7 +4,7 @@ To "Add a Tab" or to "Favorite a Tab" means to Save a particular page in the ext
 
 To read about what constitutes a Tab, please [read this article](What-is-a-Tab).
 
-To read about how to Import Tabs, please [read this article](Import-Tabs).
+To read about how to "Import Tabs", please [read this article](Import-Tabs).
 
 # Actions
 There are multiple ways to add a Tab so we'll go over this starting from the Popup and moving on to what is available in the Salesforce page.

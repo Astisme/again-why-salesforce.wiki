@@ -4,7 +4,7 @@ When you "Remove Multiple Tabs", you are performing the action of "Removing a Ta
 
 To read about how to "Remove a Tab", please [read this article](Remove-a-Tab).
 
-To read about how to "Import Tabs", please [read this article](TODO).
+To read about how to "Import Tabs", please [read this article](Import-Tabs).
 
 # Actions
 There are 2 ways to "Remove Multiple Tabs". We'll see both here
