@@ -8,7 +8,7 @@ Don't worry! Follow the instructions below and you'll be up and running in just 
 
 Here's a GIF for reference.
 
-![step by step installation instructions](/assets/safari-installation-guide.gif)
+![step by step installation instructions](https://raw.githubusercontent.com/Astisme/again-why-salesforce/main/images/safari-installation-guide.gif)
 
 ## Download the Installer
 
