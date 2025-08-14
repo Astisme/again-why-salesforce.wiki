@@ -39,3 +39,5 @@ These are all valid `data-i18n` attributes for the translator class:
 - `my_localized_text` -> will translate `my_localized_text` and put the translation into `textContent`
 - `my_localized_text+-+textContent` -> same as above
 - `my_localized_text+-+title+-+textContent` -> will translate `my_localized_text` and put the translation into `textContent` and in `title`
+
+You may continue adding `+-+` with another attribute to add the localization to that attribute as well.
