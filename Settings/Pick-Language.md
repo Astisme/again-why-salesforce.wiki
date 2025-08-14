@@ -16,15 +16,15 @@ If a translation is not available in the selected language, the english one will
 
 ## Location
 
-All translations are [found here](../../tree/main/_locales) and are always exposed when the extension is active and the user is on a Salesforce page (see the [manifest](../../tree/main/manifest/template-manifest.json) at the key `web_accessible_resources`).
+All translations are [found here](../tree/main/_locales) and are always exposed when the extension is active and the user is on a Salesforce page (see the [manifest](../tree/main/manifest/template-manifest.json) at the key `web_accessible_resources`).
 
 The sub-folders follow the [standard structure](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization#anatomy_of_an_internationalized_extension) for extension localization; the languages taken into consideration are [listed here](https://developer.chrome.com/docs/extensions/reference/api/i18n#locales).
 
 ## Implementation
 
-There is one file which [deals with the translation](../../tree/main/translator.js).
+There is one file which [deals with the translation](../tree/main/translator.js).
 
-The [english translation](../../tree/main/_locales/en/messages.json) is always loaded when the class is instantiated to ensure a graceful fallback in case of missing translations.
+The [english translation](../tree/main/_locales/en/messages.json) is always loaded when the class is instantiated to ensure a graceful fallback in case of missing translations.
 
 Localized texts which include a `\n` will have this character replaced by `<br />` when inserted into the page.
 

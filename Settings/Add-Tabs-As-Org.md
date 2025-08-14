@@ -14,6 +14,6 @@ This settings is loosely related to the one to [skip the check of Salesforce Id]
 
 ## Implementation
 
-This is all taken into account by the [favourite-manager script](../../tree/main/salesforce/favourite-manager.js) at the `addTab` function.
+This is all taken into account by the [favourite-manager script](../tree/main/salesforce/favourite-manager.js) at the `addTab` function.
 
 Before performing the call to the `TabContainer` class, the setting is checked and if enabled, saves the Tab as Org Tab; otherwise, if disabled, checks the setting related to the Salesforce Id.

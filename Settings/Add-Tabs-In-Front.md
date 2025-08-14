@@ -12,4 +12,4 @@ By default, the new Tabs are always added at the end of your Tab list.
 
 ## Implementation
 
-This is all taken into account by the [TabContainer class](../../tree/main/tabContainer.js) at the `addTab` function. Sending the paramether `addInFront = true` makes the function use `unshift` instead of `push`.
+This is all taken into account by the [TabContainer class](../tree/main/tabContainer.js) at the `addTab` function. Sending the paramether `addInFront = true` makes the function use `unshift` instead of `push`.

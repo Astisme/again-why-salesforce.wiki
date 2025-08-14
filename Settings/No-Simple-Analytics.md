@@ -6,7 +6,7 @@ We respect your choice of not sending your user count.
 By default, the extension sends a small message once every day you've used it to [Simple Analytics](https://www.simpleanalytics.com/#why).
 Simple Analytics respects your `DO NOT TRACK` browser setting so by having this enabled in your browser, this setting is implicitly enabled.
 
-Please read about it in our [Privacy Policy](../../tree/main/docs/PRIVACY_POLICY.md) file.
+Please read about it in our [Privacy Policy](../tree/main/docs/PRIVACY_POLICY.md) file.
 
 The Analytics Data is always available [at this link](https://dashboard.simpleanalytics.com/extension.again.whysalesforce).
 
