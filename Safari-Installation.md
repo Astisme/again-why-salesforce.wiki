@@ -4,6 +4,12 @@ Welcome! This guide will walk you through installing the **"Again, Why Salesforc
 Because this app is not distributed through the Mac App Store, there are a few extra steps to enable it — especially for Safari.\
 Don't worry! Follow the instructions below and you'll be up and running in just a few minutes.
 
+## Follow the GIF
+
+Here's a GIF for reference.
+
+![step by step installation instructions](https://raw.githubusercontent.com/Astisme/again-why-salesforce/main/images/safari-installation-guide.gif)
+
 ## Download the Installer
 
 Open [the releases page](https://github.com/Astisme/again-why-salesforce/releases) and find the latest release for Safari.
