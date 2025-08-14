@@ -15,3 +15,7 @@ Please select a topic which suits your interest and have fun reading!
 [Import Tabs](Import-Tabs)
 
 [Export Tabs](Export-Tabs)
+
+# Settings
+
+[Pick Language](Pick-Language)

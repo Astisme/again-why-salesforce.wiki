@@ -28,9 +28,9 @@ The [english translation](../../tree/main/_locales/en/messages.json) is always l
 
 Localized texts which include a `\n` will have this character replaced by `<br />` when inserted into the page.
 
-When this file is imported from a `.html` file, it searches through all the elements to find the ones marked with a `data-i18n=` tag (even if we do not use this API); then it gets the translation from the currently selected language json file (which is kept in-memory to avoid having to fetch it every time).
+When this file is imported from a `.html` file, it searches through all the elements to find the ones marked with a `data-i18n=` tag (even if we do not use this API); then it gets the translation from the currently selected language `.json` file (which is kept in-memory to avoid having to fetch it every time).
 
-The `data-i18n` tag must contain the key to the corresponding translation in the locale json file or no translation will be found and the text contained will be shown to the user.
+The `data-i18n` tag must contain the key to the corresponding translation in the locale `.json` file or no translation will be found and the text contained will be shown to the user.
 Furthermore, the tag may contain a separator (for now equal to `+-+`) + where the translated text should be displayed (`textContent` | `innerText` | `title` | ...).
 
 ### Example
