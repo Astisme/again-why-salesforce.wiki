@@ -9,6 +9,8 @@ You may sort your Tabs as follows:
 2. By Org ascending;
 2. By Org descending;
 
+MAKE SURE TO SAVE your changes before exiting the Settings page.
+
 By default, your Tab list is unsorted (unless you manually sort it).
 
 <!--
@@ -22,3 +24,5 @@ By default, your Tab list is unsorted (unless you manually sort it).
 Everything is dealt with by the [TabContainer class](../tree/main/tabContainer.js).
 
 While sorting is relatively easy (see `sort` function on the linked file), keeping the Tabs sorted at all times is al little bit more involved since we have to ensure to keep them sorted only if the user wants them to be and with the paramethers set by them. The 2 functions `checkSetSorted` and `checkShouldKeepSorted` were created to help overcome this particular issue every time before the array has to be synced.
+
+The class stores information about the sorting option and direction to persist it throughout the various changes.
