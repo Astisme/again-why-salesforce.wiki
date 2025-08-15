@@ -16,6 +16,8 @@ Please select a topic which suits your interest and have fun reading!
 
 [Export Tabs](Export-Tabs)
 
+[Sort Tabs](Sort-Tabs)
+
 # Settings
 
 [Pick extension language](Pick-Language)
