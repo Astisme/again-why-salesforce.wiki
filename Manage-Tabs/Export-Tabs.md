@@ -12,7 +12,6 @@ There are 3 ways to launch the Export function and all of them require you to be
 Popup|Open the Popup and click on the `Export` button at the top right.
 -|-
 Context Menu|Right-click anywhere on the page (not on a link though); move your mouse to `Again, Why Salesforce` and click `Export Tabs`.
--|-
 Keyboard Shortcut|Perform the keyboard shortcut linked to the `Export` function (default: `Alt+Shift+X`; MacOS default: `Option+Shift+X`)
 
 For browsers other than Safari, if you have **never used** this function, the extension needs to be granted the **downloads permission**.
