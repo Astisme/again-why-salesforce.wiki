@@ -9,8 +9,9 @@ To read about how to Save a Tab, please [read this article](Save-a-Tab).
 # Actions
 There are 3 ways to launch the Export function and all of them require you to be on a Salesforce Setup page.
 
-Popup|Open the Popup and click on the `Export` button at the top right.
+Where|What
 -|-
+Popup|Open the Popup and click on the `Export` button at the top right.
 Context Menu|Right-click anywhere on the page (not on a link though); move your mouse to `Again, Why Salesforce` and click `Export Tabs`.
 Keyboard Shortcut|Perform the keyboard shortcut linked to the `Export` function (default: `Alt+Shift+X`; MacOS default: `Option+Shift+X`)
 
