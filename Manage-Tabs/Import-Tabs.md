@@ -14,7 +14,6 @@ Where|What
 -|-
 Popup|Open the Popup and click on the `Import` button at the top right.
 Context Menu|Right-click anywhere on the page (not on a link though); move your mouse to `Again, Why Salesforce` and click `Import Tabs`.
--|-
 Keyboard Shortcut|Perform the keyboard shortcut linked to the `Import` function (default: `Alt+Shift+M`; MacOS default: `Option+Shift+M`)
 
 Now that the Import Modal has been opened, please adjust the settings as you prefer.
