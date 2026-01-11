@@ -6,9 +6,13 @@ Tabs are also shown inside the popup of the extension, accessible by clicking on
 
 To read about how to Save a Tab, please [read this article](Save-a-Tab).
 
+To read about how to Sort your Tabs, please [read this article](Sort-Tabs).
+
 # Definition
 
 A Tab is a [JSON](https://www.wikipedia.org/wiki/JSON) with 3 specific properties: `Label`, `Url`, and `Org`.
+
+Plus 2 metadata properties: `Click Count` and `Click Date` which are used for sorting.
 
 ## Label
 
@@ -18,7 +22,7 @@ This is the name of the Tab which you use to quickly recall where a Tab points t
 - ⚡
 - Flows
 - Email-to-Case
-- Wiki
+- Wiki I love
 
 ## Url
 
@@ -28,7 +32,7 @@ This contitues the link to where the Tab will send you to. This is a special kin
 - /lightning
 - /lightning/app/standard__FlowsApp
 - EmailToCase/home
-- https://www.wikipedia.org/wiki/Salesforce
+- `https://www.wikipedia.org/wiki/Salesforce`
 
 ## Org
 
@@ -39,6 +43,18 @@ Tabs which have this property filled in are known as **org-specific** Tabs.
 - myproductionorg
 - mydevorg--sandbox
 - _[no value]_
+
+## Click Count
+
+This is a metadata property which counts up every time you click on a particular Tab from the Salesforce Setup page.
+
+You will never have to update this number manually.
+
+## Click Date
+
+This is a metadata property which is set to the date (from `Date.now()`) of the last time you clicked on a particular Tab from the Salesforce Setup page.
+
+You will never have to update this date manually.
 
 ## Example
 A Tab is any of these values:
@@ -68,5 +84,11 @@ A Tab is any of these values:
     label: "Case",
     url: "ObjectManager/Case/FieldsAndRelationships/view",
     org: "mysandboxorg--customname.sandbox"
+},
+{
+    label: "Flows",
+    url: "/lightning/app/standard__FlowsApp",
+    "click-count": 4,
+    "click-date": 1760969902488
 },
 ```
