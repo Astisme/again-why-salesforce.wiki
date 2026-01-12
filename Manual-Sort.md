@@ -21,14 +21,17 @@ You can simply drag and drop your Tabs from the Salesforce Setup page whenever y
 
 The operation movement is horizontal.
 
-### Context Menu
-#### Manage Tabs modal
-When you're on a Salesforce Setup page, right-click on the page then move your mouse to `Again, Why Salesforce` and click `Manage Tabs` in the sub-menu; a modal will open up with all your Tabs displayed.
+### Manage Tabs modal
+There are 2 ways to open the Manage Tabs modal
+1. When you're on a Salesforce Setup page, right-click on the page then move your mouse to `Again, Why Salesforce` and click `Manage Tabs` in the sub-menu
+2. Open the popup and click on `Manage Tabs`
 
+The modal will open with all your Tabs displayed.
 You can reorder your Tabs with drag and drop using the 6 dots on the left of each row.
 
 The operation movement is vertical.
 
+### Context Menu
 #### One-shot Actions
 When you're on a Salesforce Setup page, right-click on the page then move your mouse to `Again, Why Salesforce` and click `Move Tab` in the sub-menu;  move again your mouse to the option you'd like your selected Tab to be moved by.
 
