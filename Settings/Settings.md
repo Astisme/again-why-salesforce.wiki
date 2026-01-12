@@ -1,4 +1,21 @@
+# How to open the Settings page
+There are 4 ways to open the extension's Settings page
+
+## Salesforce
+### Context Menu
+When you're on a Salesforce Setup page, right-click on the page then move your mouse to `Again, Why Salesforce` and click `Settings` in the sub-menu.
+### Keyboard Shortcut
+When you're on a Salesforce Setup page, perform the keyboard shortcut linked to the Settings function (default: Alt+Comma; MacOS default: Option+Comma).
+## Popup
+Open the popup and click on the gear icon in the top-right.
+## Built-in Browser Way
+Please look up online how to open the extension's Settings page based on which browser you're using.
+
+# Related pages
+
 Please find a Setting page for which you'd like to know more about.
+
+[Style your Tabs](Style-your-Tabs)
 
 [Pick extension language](Pick-Language)
 
