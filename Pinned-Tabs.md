@@ -2,10 +2,10 @@
 A Pinned Tab is a Tab which is always kept at the beginning of your favourite Tabs.
 
 By default, they
+- don't get sorted with the rest of your Tabs
 - have a rose background
 > - and normal text if they are generic Tabs
 > - and bold text if they are Org Tabs
-- don't get sorted with the rest of your Tabs
 
 Unpinned Tabs will be automatically moved at the end of the Pinned list when using a Pin action on them.
 
