@@ -38,7 +38,7 @@ To get to these actions, make sure to click on the page and NOT on your Tabs.
 |[Export Tabs](Export-Tabs)|Show the related modal to start the Export process|
 |[Save as Tab](Save-a-Tab)|Save the current page as a Tab|
 |[Remove Tab](Remove-a-Tab)|Remove the current page from your Tabs|
-|[Manage Tabs](Manage-Tabs)|Show the related modal to start managing your Tabs|
+|[Manage Tabs](Manage-Tabs-modal)|Show the related modal to start managing your Tabs|
 
 # Tab Actions
 To get to these actions, make sure to click on one of your Tabs.
