@@ -4,9 +4,9 @@ By changing the extension language setting, you can decide in which language `Ag
 
 All the available languages are listed when clicking on the dropdown for this setting (if you cannot find your favourite language, it is currently unsupported).
 
-By default, the extension uses the english texts. If you prefer, you may set it to follow your current Salesforce user language (this requires us to read the one of your cookies; this permission is currently only used for this use case).
+By default, the extension uses the English texts. If you prefer, you may set it to follow your current Salesforce user language (this requires us to read one of your cookies; this permission is currently only used for this use case).
 
-If a translation is not available in the selected language, the english one will be used in its place.
+If a translation is not available in the selected language, the English one will be used in its place.
 
 <!--
 ## GIF
@@ -24,7 +24,7 @@ The sub-folders follow the [standard structure](https://developer.mozilla.org/en
 
 There is one file which [deals with the translation](../tree/main/translator.js).
 
-The [english translation](../tree/main/_locales/en/messages.json) is always loaded when the class is instantiated to ensure a graceful fallback in case of missing translations.
+The [English translation](../tree/main/_locales/en/messages.json) is always loaded when the class is instantiated to ensure a graceful fallback in case of missing translations.
 
 Localized texts which include a `\n` will have this character replaced by `<br />` when inserted into the page.
 
