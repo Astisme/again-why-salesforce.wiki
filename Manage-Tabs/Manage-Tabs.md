@@ -11,3 +11,5 @@ Please find a Topic you'd like to read next.
 [Export Tabs](Export-Tabs)
 
 [Sort Tabs](Sort-Tabs)
+
+[Manage Tabs modal](Manage-Tabs-modal)
