@@ -46,3 +46,5 @@ Please find a Setting page for which you'd like to know more about.
 [Prevent use of Simple Analytics](No-Simple-Analytics)
 
 [Keep Tabs sorted](Keep-Tabs-Sorted)
+
+> Last Updated at: v2.2.0
