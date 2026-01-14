@@ -7,7 +7,7 @@ To read about how to "Remove a Tab", please [read this article](Remove-a-Tab).
 To read about how to "Import Tabs", please [read this article](Import-Tabs).
 
 # Actions
-There are 2 ways to "Remove Multiple Tabs". We'll see both here
+There are many ways to "Remove Multiple Tabs". We'll see all here
 
 ## Salesforce Context Menu
 Using Context Menus, you'll be able to massively Remove your favourite Tabs.
@@ -69,10 +69,4 @@ Tabs before: a, @, b, c\* _(c is org-specific, @ is for another Org)_
 _click on "Reset to Default" from b_
 Tabs after: ⚡, Flows, Users
 
-## Popup
-You may "Remove Multiple Tabs" using an escamotage from the Popup page: during the import process, you have the option to "Overwrite saved tabs".
-By keeping this option enabled, you'll be able to import any Tabs and Remove the saved ones at the same time.
-
-### Tip
-You can invoke the import functionality from the Context Menus as well.
-From Salesforce Setup, click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Import Tabs`.
+> Last Updated at: v2.2.0
