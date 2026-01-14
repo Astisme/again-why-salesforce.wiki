@@ -10,7 +10,7 @@ To read about how to "Import Tabs", please [read this article](Import-Tabs).
 There are multiple ways to add a Tab so we'll go over this starting from the Popup and moving on to what is available in the Salesforce page.
 
 ## Manage Tabs
-In the "Manage Tabs" modal (if you need to know how to get to this modal, please [read this article](Manage-Tabs)), you'll see all the already saved Tabs (if you haven't set up any of them yet, you'll still find 3 default Tabs ready for you to try) and at the bottom of the list, you should see a row with grayed-out boxes (input fields) with some placeholder text.
+In the "Manage Tabs" modal (if you need to know how to get to this modal, please [read this article](Manage-Tabs-modal)), you'll see all the already saved Tabs (if you haven't set up any of them yet, you'll still find 3 default Tabs ready for you to try) and at the bottom of the list, you should see a row with grayed-out boxes (input fields) with some placeholder text.
 
 Simply click on those boxes and insert the Label of the Tab in the box on the left and the URL to which you want to be redirected in the box on the center; you might also fill in the box on the right with the Org in which you want to see the Tab.
 Now, to Save the Tab you've written, simply click on the "Save" button at the bottom of the modal. The modal will close and you'll see a message on the screen telling you that the Tabs have been saved correctly.
@@ -36,3 +36,5 @@ When you're on a page you'd like to save, right-click anywhere on the screen (no
 
 ### Keyboard Shortcut
 When you're on a page you'd like to save, perform the keyboard shortcut linked to the `Save Tab` function (default: `Alt+Shift+P`; MacOS default: `Option+Shift+P`). You should see a message on the screen telling you that the Tabs have been saved correctly.
+
+> Last Updated at: v2.2.0
