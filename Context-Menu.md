@@ -52,19 +52,22 @@ To get to these actions, make sure to click on one of your Tabs.
 |Move left|Move Tab|Moves the Tab one spot towards the beginning of the list (but does not pin the Tab)|
 |Move right|Move Tab|Moves the Tab one spot towards the end of the list (but does not unpin the Tab)|
 |Make last|Move Tab|Moves the Tab to the end of the list (but does not unpin the Tab)|
-|Pin|Move Tab|Adds a Tab to the end of the Pinned list and pins it|
-|Unpin|Move Tab|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
+|Pin|Move Tab|Adds the Tab to the end of the Pinned list and pins it|
+|Unpin|Move Tab|Removes the Tab from the Pinned list and moves it to the beginning of the Unpinned list|
+|This Tab|Remove Tab(s)|Removes the Tab from your favourite Tabs|
+|Other Tabs|Remove Tab(s)|Keeps **only** the Tab in your favourite Tab list|
+|Tabs to the Left|Remove Tab(s)|Removes **all** Tabs on the left of the selected Tab in the same list (if it is unpinned, it will remove only the unpinned Tabs on the left)|
+|Tabs to the Right|Remove Tab(s)|Removes **all** Tabs on the right of the selected Tab in the same list (if it is pinned, it will remove only the pinned Tabs on the right)|
+|Remove Pinned|Remove Tab(s)|Removes all Pinned Tabs and resets the Pinned list to 0|
+|Remove Unpinned|Remove Tab(s)|Removes all the Tabs which are not currently Pinned|
+|All visible Tabs|Remove Tab(s)|Removes all the Tabs currently shown (does not remove Tabs used in other Orgs)|
+|All generic Tabs|Remove Tab(s)|Removes all the Tabs which do NOT have an Org set|
+|Remove all Tabs|Remove Tab(s)|You won't have any favourite Tabs after performing this action|
+|Reset Default Tabs|Remove Tab(s)|Removes all your favourite Tabs and adds the Tabs you had when you first installed the extension|
+|Hide generic Tabs|Remove Tab(s)|_[does not remove]_ Temporarily hides all the Tabs which do NOT have an Org set|
+|Hide Org Tabs|Remove Tab(s)|_[does not remove]_ Temporarily hides all the Tabs which have an Org set|
+|by Label|Sort Tabs|Sorts your Tabs by Label ascending (then descending)|
+|by URL|Sort Tabs|Sorts your Tabs by URL ascending (then descending)|
+|by Org|Sort Tabs|Sorts your Tabs by Org ascending (then descending)|
+|by Usage|Sort Tabs|Sorts your Tabs by click-count (how many times you've clicked on a Tab) descending (then ascending)|
+|by Time|Sort Tabs|Sorts your Tabs by click-date (when was the last time you've clicked on a Tab) descending (then ascending)|
