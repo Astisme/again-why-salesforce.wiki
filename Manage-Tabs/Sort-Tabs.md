@@ -36,6 +36,9 @@ If your Tabs are not sorted or if they're sorted by another field (i.e., they're
 
 If you'd rather have them sorted descending, simply follow the same steps as above and click on the same sorting field.
 
+The opposite applies for "Click Count" and "Click Date" which sort descending by default; then ascending.
+This is due to the fact that if you sort by these fields it's probably due to the fact that you want to find one of your most used or most recently used Tabs.
+
 ## Example
 
 We have five items.
@@ -66,3 +69,5 @@ _Click Date here is shown as an actual date in format YYYY/MM/DD but is actually
 | **Org** | C (none) → D (mycustomorg2) → A (mycustomorg3) → E (mycustomorg4) → B (mycustomorg5) | B (mycustomorg5) → E (mycustomorg4) → A (mycustomorg3) → D (mycustomorg2) → C (none) |
 | **Click Count** | E (none) → A (3) → C (4) → B (7) → D (10) | D (10) → B (7) → C (4) → A (3) → E (none) |
 | **Click Date** | E (none) → C (2025/12/25) → D (2026/01/01) → B (2026/01/06) → A (2026/04/05) | A (2026/04/05) → B (2026/01/06) → D (2026/01/01) → C (2025/12/25) → E (none) |
+
+> Last Updated at: v2.2.0
