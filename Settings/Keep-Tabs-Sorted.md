@@ -21,10 +21,11 @@ By default, your Tab list is unsorted (unless you manually sort it).
 ## GIF
 -->
 
-# Info
-`By Usage` sorts your Tabs based on how many times you've clicked on them.
-
-`By Time` sorts your Tabs based on the last time you've clicked on them.
+> ![Info](https://img.shields.io/badge/Info-skyblue)
+> 
+> `By Usage` sorts your Tabs based on how many times you've clicked on them.
+> 
+> `By Time` sorts your Tabs based on the last time you've clicked on them.
 
 # Technicalities
 
