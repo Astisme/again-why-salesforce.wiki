@@ -24,20 +24,23 @@ Please refer to [the wiki page](Keep-Tabs-Sorted) for this setting for further i
 ### Context Menu
 When you're on a Salesforce Setup page, right-click on any of your Tabs then move your mouse to `Again, Why Salesforce` and click `Sort Tabs` in the sub-menu; move again your mouse to the option you'd like your Tabs to be sorted by.
 
-#### Warning
-The Context Menu sorting was created to be a one-off sort.
-This means that the Tabs won't stay sorted if you add a new Tab into the mix.
+> ![Warning](https://img.shields.io/badge/Warning-orange)
+> 
+> The Context Menu sorting was created to be a one-off sort.
+> This means that the Tabs won't stay sorted if you add a new Tab into the mix.
 
 You may use both the persistent sorting from the Settings and sort your Tabs with the Context Menu to temporarily sort them by another field and then restore the original sorting option when you navigate to another page.
 
-#### Tip
+> ![Tip](https://img.shields.io/badge/Tip-gray)
+> 
+> If your Tabs are not sorted or if they're sorted by another field (i.e., they're sorted by Label and now you want to sort them by URL), they'll be sorted ascending by default.
+> 
+> If you'd rather have them sorted descending, simply follow the same steps as above and click on the same sorting field.
 
-If your Tabs are not sorted or if they're sorted by another field (i.e., they're sorted by Label and now you want to sort them by URL), they'll be sorted ascending by default.
-
-If you'd rather have them sorted descending, simply follow the same steps as above and click on the same sorting field.
-
-The opposite applies for "Click Count" and "Click Date" which sort descending by default; then ascending.
-This is due to the fact that if you sort by these fields it's probably due to the fact that you want to find one of your most used or most recently used Tabs.
+> ![Warning](https://img.shields.io/badge/Warning-orange)
+> 
+> The opposite applies for "Click Count" and "Click Date" which sort descending by default; then ascending.
+> This is due to the fact that if you sort by these fields it's probably due to the fact that you want to find one of your most used or most recently used Tabs.
 
 ## Example
 
