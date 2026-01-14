@@ -64,3 +64,5 @@ We have 6 items (_**A, B, C**_, D, E, F) and the first 3 (_**A, B, C**_) are Pin
 
 #### Note
 The expressions `the end of the Pinned list` and `the beginning of the Unpinned list` represent the same exact location and may be used interchangeably.
+
+> Last Updated at: v2.2.0
