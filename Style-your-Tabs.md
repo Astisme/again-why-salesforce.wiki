@@ -30,3 +30,5 @@ Here's a list to give you a taste of which properties are available to be styled
 - Bar at the top color (only for active Tabs)
 
 All color styles can be set using the color wheel which is built into your browser.
+
+> Last Updated at: v2.2.0
