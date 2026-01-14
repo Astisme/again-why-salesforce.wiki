@@ -71,3 +71,5 @@ To get to these actions, make sure to click on one of your Tabs.
 |by Org|Sort Tabs|Sorts your Tabs by Org ascending (then descending)|
 |by Usage|Sort Tabs|Sorts your Tabs by click-count (how many times you've clicked on a Tab) descending (then ascending)|
 |by Time|Sort Tabs|Sorts your Tabs by click-date (when was the last time you've clicked on a Tab) descending (then ascending)|
+
+> Last Updated at: v2.2.0
