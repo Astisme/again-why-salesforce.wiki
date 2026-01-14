@@ -92,3 +92,5 @@ A Tab is any of these values:
     "click-date": 1760969902488
 },
 ```
+
+> Last Updated at: v2.2.0
