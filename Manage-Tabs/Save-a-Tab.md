@@ -18,8 +18,9 @@ Now, to Save the Tab you've written, simply click on the "Save" button at the bo
 ### Example
 You could write `Flows` in the box on the left (which will be your Label) and `Flows/home` in the box on the right (which will be your URL); then click on the Save button and have your Tabs saved!
 
-### Tip
-The URL input field has a trick up its sleeve! Try pasting a full URL instead of writing everything!
+> ![Tip](https://img.shields.io/badge/Tip-gray)
+> 
+> The URL input field has a trick up its sleeve! Try pasting a full URL instead of writing everything!
 
 ## Salesforce
 As mentioned before, all the saved Tabs are shown in the blank space at the top of the Salesforce Setup page, but this is only where you can find them.
@@ -27,9 +28,10 @@ To save a Tab without using the Manage Tabs modal, you can click on the light-bl
 The Star is not shown for `Home` and `Object Manager` because they're always shown even without this extension.
 Once you've clicked the Star, the Tab is automatically added at the end of your list and is ready to be used.
 
-### Tip
-You may save any Salesforce Setup page, even ones which correlate to a Custom Field or a specific Custom Metadata.
-These Tabs are known as org-specific Tabs and are shown in bold (by default) in Salesforce and with their Org field in the Manage Tabs modal.
+> ![Tip](https://img.shields.io/badge/Tip-gray)
+> 
+> You may save any Salesforce Setup page, even ones which correlate to a Custom Field or a specific Custom Metadata.
+> These Tabs are known as org-specific Tabs and are shown in bold (by default) in Salesforce and with their Org field in the Manage Tabs modal.
 
 ### Context Menu
 When you're on a page you'd like to save, right-click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Save as tab` in the sub-menu.
