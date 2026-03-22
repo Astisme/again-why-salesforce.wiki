@@ -34,9 +34,9 @@ Once you've clicked the Star, the Tab is automatically added at the end of your 
 > These Tabs are known as org-specific Tabs and are shown in bold (by default) in Salesforce and with their Org field in the Manage Tabs modal.
 
 ### Context Menu
-When you're on a page you'd like to save, right-click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Save as tab` in the sub-menu.
+When you're on a page you'd like to save, right-click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Save as Tab` in the sub-menu.
 
 ### Keyboard Shortcut
-When you're on a page you'd like to save, perform the keyboard shortcut linked to the `Save Tab` function (default: `Alt+Shift+P`; MacOS default: `Option+Shift+P`). You should see a message on the screen telling you that the Tabs have been saved correctly.
+When you're on a page you'd like to save, perform the keyboard shortcut linked to the `Save Tab` function (default: `Alt+Shift+E`; MacOS default: `Option+Shift+E`). You should see a message on the screen telling you that the Tabs have been saved correctly.
 
-> Last Updated at: v2.2.0
+> Last Updated at: v2.2.3
