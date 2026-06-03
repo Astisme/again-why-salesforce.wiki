@@ -26,9 +26,11 @@ The popup will ask you if you want to grant this permission every time you open 
 
 This permission is often used as a mandatory permission by other extensions because it grants access to the pages where you'd expect the extension to show up.
 
-It will allow the extension to start up whenever your current page matches either one of these RegEx (aka any Salesforce Setup page):
+In the current manifest, these Salesforce Setup patterns are listed as host permissions so the extension can start up whenever your current page matches either one of these RegEx (aka any Salesforce Setup page):
 - `https://*.my.salesforce-setup.com/*`
 - `https://*.lightning.force.com/*`
+
+The optional host permission is `*://*.my.salesforce.com/*` and is requested with `cookies` so the extension can follow your Salesforce language.
 
 ## Export
 > ![Info](https://img.shields.io/badge/Info-skyblue)
@@ -50,4 +52,4 @@ You may grant the optional permissions from the [Settings page](Settings).
 ## Browser's built-in way
 Look up online how to grant optional permissions based on which browser you're using.
 
-> Last Updated at: v2.2.0
+> Last Updated at: v2.2.5

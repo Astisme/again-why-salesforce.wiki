@@ -12,8 +12,10 @@ By default, the extension performs this check and if the page you chose to favou
 
 ## Location
 
-Based on [this source](https://www.fishofprey.com/2011/09/obscure-salesforce-object-key-prefixes.html), we create a `RegExp` in the [constants.js file](../tree/main/constants.js) which is then used by the [`Tab class`](../tree/main/tab.js) to test a given URL with the function `containsSalesforceId`.
+Based on [this source](https://www.fishofprey.com/2011/09/obscure-salesforce-object-key-prefixes.html), we create a `RegExp` in the [constants.js file](../blob/main/src/core/constants.js) which is then used by the [`Tab class`](../blob/main/src/core/tab.js) to test a given URL with the function `containsSalesforceId`.
 
 ## Implementation
 
 The `containsSalesforceId` function is called after checking if this setting is disabled.
+
+> Last Updated at: v2.2.5

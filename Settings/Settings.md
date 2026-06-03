@@ -5,7 +5,7 @@ There are 4 ways to open the extension's Settings page
 ### Context Menu
 When you're on a Salesforce Setup page, right-click on the page then move your mouse to `Again, Why Salesforce` and click `Settings` in the sub-menu.
 ### Keyboard Shortcut
-When you're on a Salesforce Setup page, perform the keyboard shortcut linked to the Settings function (default: Alt+Comma; MacOS default: Option+Comma).
+When you're on a Salesforce Setup page, perform the keyboard shortcut linked to the Settings function (default where supported: Alt+Comma; MacOS default where supported: Option+Comma). Chrome and Edge do not set a default shortcut for this command.
 ## Popup
 Open the popup and click on the gear icon in the top-right.
 ## Built-in Browser Way
@@ -47,4 +47,4 @@ Please find a Setting page for which you'd like to know more about.
 
 [Keep Tabs sorted](Keep-Tabs-Sorted)
 
-> Last Updated at: v2.2.0
+> Last Updated at: v2.2.5

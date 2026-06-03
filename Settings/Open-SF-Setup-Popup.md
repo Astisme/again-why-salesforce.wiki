@@ -17,6 +17,8 @@ This setting is closely related to the one which enables to [open the Salesforce
 ## Implementation
 
 When clicking on the popup, the extension checks which page is currently opened.
-If the page is not a Salesforce one, a page with a single button pointing to your Org's Setup page is shown.
+If the page is a Salesforce Lightning page but not a Salesforce Setup page, a page with a single button pointing to your Org's Setup page is shown. If the page is not a Salesforce page, the popup points to the Salesforce Login page instead.
 
 This setting lets the user move quickly to the Setup page without requiring them to manually click on the shown button.
+
+> Last Updated at: v2.2.5

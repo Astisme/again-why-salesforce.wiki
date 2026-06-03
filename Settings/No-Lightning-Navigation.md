@@ -16,8 +16,10 @@ This means that this setting works independetly from the setting to [always open
 
 ## Implementation
 
-The Lightning Navigation is enabled by adding [a simple script](../tree/main/salesforce/lightning-navigation.js) to the visited Salesforce Setup page which enables the extension to use it.
+The Lightning Navigation is enabled by adding [a simple script](../blob/main/src/salesforce/lightning-navigation.js) to the visited Salesforce Setup page which enables the extension to use it.
 
 The script listens to messages exchange from within the extension and works when a message with `what: "lightningNavigation"` is passed; then, proceeds to invoke the `$A` object to get the navigation object to fire (`e.force:navigateToSObject` or `e.force:navigateToURL`).
 
 Enabling this setting will prevent the extension from inserting such script into the page, making it unavailable (after a page reload if enabled with a Salesforce Setup page opened).
+
+> Last Updated at: v2.2.5

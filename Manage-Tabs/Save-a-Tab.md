@@ -26,7 +26,9 @@ You could write `Flows` in the box on the left (which will be your Label) and `F
 As mentioned before, all the saved Tabs are shown in the blank space at the top of the Salesforce Setup page, but this is only where you can find them.
 To save a Tab without using the Manage Tabs modal, you can click on the light-blue Star found at the top-right of the inner page (at the right of the title of the page).
 The Star is not shown for `Home` and `Object Manager` because they're always shown even without this extension.
-Once you've clicked the Star, the Tab is automatically added at the end of your list and is ready to be used.
+Once you've clicked the Star, the Tab is automatically added to your list and is ready to be used.
+By default, new Tabs are added at the end of your Tab list.
+If [Add new Tabs in front](Add-Tabs-In-Front) is enabled, new Tabs are added after any pinned Tabs.
 
 > ![Tip](https://img.shields.io/badge/Tip-gray)
 > 
@@ -37,6 +39,6 @@ Once you've clicked the Star, the Tab is automatically added at the end of your 
 When you're on a page you'd like to save, right-click anywhere on the screen (not on a link though) then move your mouse to `Again, Why Salesforce` and click `Save as Tab` in the sub-menu.
 
 ### Keyboard Shortcut
-When you're on a page you'd like to save, perform the keyboard shortcut linked to the `Save Tab` function (default: `Alt+Shift+E`; MacOS default: `Option+Shift+E`). You should see a message on the screen telling you that the Tabs have been saved correctly.
+When you're on a page you'd like to save, perform the keyboard shortcut linked to the `Save Tab` function (default: `Alt+Shift+K`; MacOS default: `Option+Shift+K`). You should see a message on the screen telling you that the Tabs have been saved correctly.
 
-> Last Updated at: v2.2.3
+> Last Updated at: v2.2.5

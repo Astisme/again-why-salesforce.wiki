@@ -2,7 +2,6 @@
 
 A Tab or a "Favourite Tab" is the core part of this extension. It enables you to move faster between various Salesforce Setup pages without having to manually search everytime.
 Tabs are shown inside Salesforce Setup page, next to `Home` and `Object Manager`, directly below the `Search Setup` search bar.
-Tabs are also shown inside the popup of the extension, accessible by clicking on its icon at the top of your browser.
 
 To read about how to Save a Tab, please [read this article](Save-a-Tab).
 
@@ -26,7 +25,7 @@ This is the name of the Tab which you use to quickly recall where a Tab points t
 
 ## Url
 
-This contitues the link to where the Tab will send you to. This is a special kind of `Url` since it does not include the [domain](https://www.wikipedia.org/wiki/Domain_name) when pointing to a Salesforce page nor does it include the `/lightining/setup/` string when pointing to a Salesforce Setup page.
+This contitues the link to where the Tab will send you to. This is a special kind of `Url` since it does not include the [domain](https://www.wikipedia.org/wiki/Domain_name) when pointing to a Salesforce page nor does it include the `/lightning/setup/` string when pointing to a Salesforce Setup page.
 
 ### Example
 - /lightning
@@ -36,7 +35,7 @@ This contitues the link to where the Tab will send you to. This is a special kin
 
 ## Org
 
-This is an _optional_ property which allows you to segregate a Tab to only a particular `Org`. Valid values include everything from your Org link which is found between `https://www.` and `.my.salesforce-setup.com/` (or `.my.salesforce.com/` or `.lightning.force.com`).
+This is an _optional_ property which allows you to segregate a Tab to only a particular `Org`. Valid values include the [host prefix](https://en.wikipedia.org/wiki/Hostname) from your Salesforce Org link before `.my.salesforce-setup.com`, `.my.salesforce.com`, or `.lightning.force.com` (not including `https://www.` which is taken for granted).
 Tabs which have this property filled in are known as **org-specific** Tabs.
 
 ### Example
@@ -93,4 +92,4 @@ A Tab is any of these values:
 },
 ```
 
-> Last Updated at: v2.2.0
+> Last Updated at: v2.2.5
