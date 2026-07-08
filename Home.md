@@ -49,3 +49,9 @@ Please select a topic which suits your interest and have fun reading!
 [Prevent use of Simple Analytics](No-Simple-Analytics)
 
 [Keep Tabs sorted](Keep-Tabs-Sorted)
+
+# Quality of Life
+
+[Context Menus](Context-Menu)
+
+[Commands / Hot Keys](Commands)
