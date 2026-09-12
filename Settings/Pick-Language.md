@@ -16,7 +16,7 @@ If a translation is not available in the selected language, the English one will
 
 ## Location
 
-All translations are [found here](../blob/main/src/manifest/template-manifest.json) at the key `web_accessible_resources`).
+All translations are [found here](../blob/main/src/manifest/template-manifest.json) at the key `web_accessible_resources`.
 
 The sub-folders follow the [standard structure](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization#anatomy_of_an_internationalized_extension) for extension localization; the languages taken into consideration are [listed here](https://developer.chrome.com/docs/extensions/reference/api/i18n#locales).
 

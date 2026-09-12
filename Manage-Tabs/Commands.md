@@ -14,7 +14,7 @@ Let's say you want to "Open in another Org". This is the schema you should follo
 If the `Command` which has been set up is `Alt+Shift+O`, you'd have to press those 3 keys (`Alt`, `Shift`, `O`) at the same time.
 
 After doing that, the requested modal will open on your screen.
-[Read here for more information](Open-Other-Org)
+[Read here for more information](#Page-Actions)
 
 # Example Tab Action
 Let's say you want to "Toggle Org". This is the schema you should follow:

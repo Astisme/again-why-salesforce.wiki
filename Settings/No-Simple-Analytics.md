@@ -29,4 +29,6 @@ The function checks the setting and the last time a ping was sent. If the settin
 The path is `/` for daily usage pings and `/new-user` for new users. 
 The extension version is sent as `utm_source`.
 
-> Last Updated at: v2.2.5
+On uninstall, if pings are enabled, a ping is sent to `/uninstall` with the extension version as `utm_source`.
+
+> Last Updated at: v2.2.6
